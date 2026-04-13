@@ -1,0 +1,60 @@
+[
+    {
+        "plaka": "34AC58",
+        "marka": "Opel",
+        "model": "Corsa",
+        "ucret": "1000",
+        "durum": "Müsait",
+        "kiralayan": "",
+        "resim": "images/opel corsa foto.jpeg",
+        "baslangic_tarihi": "",
+        "bitis_tarihi": ""
+    },
+    {
+        "plaka": "06 ANK 456",
+        "marka": "Renault",
+        "model": "Clio",
+        "ucret": "1100",
+        "durum": "Kirada",
+        "kiralayan": "Efe",
+        "resim": "images/Renault Clio.jpeg",
+        "baslangic_tarihi": "02.01.2026",
+        "bitis_tarihi": "14.01.2026"
+    },
+    {
+        "plaka": "35 IZM 789",
+        "marka": "Toyota",
+        "model": "Corolla",
+        "ucret": "1500",
+        "durum": "Müsait",
+        "kiralayan": "",
+        "resim": "images/toyota carolla.png"
+    },
+    {
+        "plaka": "16 BUR 321",
+        "marka": "Peugeot",
+        "model": "3008",
+        "ucret": "2200",
+        "durum": "Müsait",
+        "kiralayan": "",
+        "resim": "images/peugeot 3008.jpeg"
+    },
+    {
+        "plaka": "34 IST 555",
+        "marka": "BMW",
+        "model": "520i",
+        "ucret": "4000",
+        "durum": "Müsait",
+        "kiralayan": "",
+        "resim": "images/bmw 520i.jpg"
+    },
+    {
+        "plaka": "56CC89",
+        "marka": "Hyundai",
+        "model": "i20",
+        "ucret": "1300",
+        "durum": "Müsait",
+        "kiralayan": "",
+        "resim": "C:/Users/Yusuf Salih/Desktop/Python/PythonProjeAraçKiralama/images/hyundai i20.jpg"
+    }
+]
